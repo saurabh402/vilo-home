@@ -6,10 +6,13 @@
 
 ### *"Your Home, Our Care. Professional Services at Your Doorstep."*
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-vilo--home--nu.vercel.app-061A33?style=for-the-badge&logo=vercel&logoColor=D9A928)](https://vilo-home-nu.vercel.app)
 [![Vite](https://img.shields.io/badge/Vite-6.2.0-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![React](https://img.shields.io/badge/React-19.0.0-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7.3-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.4.17-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+
+**🌐 Live Application:** [https://vilo-home-nu.vercel.app](https://vilo-home-nu.vercel.app)
 
 *Built strictly according to the **Vilo Home Services Product Requirements & Build Specification (34 Pages)** and official reference UI mockup.*
 
@@ -161,7 +164,8 @@ vilo-home/
 │   ├── context/
 │   │   └── AppContext.tsx       # Global state machine, role switching & business logic
 │   ├── data/
-│   │   └── mockData.ts          # Mock dataset for services, categories, users & bookings
+│   │   ├── mockData.ts          # Mock dataset for services, categories, users & bookings
+│   │   └── translations.ts      # Multi-language strings (EN, HI, Hinglish)
 │   └── components/
 │       ├── common/              # Common UI Elements
 │       │   ├── Header.tsx               # Sticky header with location & wallet pill
