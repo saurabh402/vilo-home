@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useApp } from '../../context/AppContext';
-import { VihaanLogo } from '../common/VihaanLogo';
+import { ViloLogo } from '../common/ViloLogo';
 import {
   ArrowLeft,
   Sparkles,
@@ -13,7 +13,7 @@ import {
   Award
 } from 'lucide-react';
 
-export const VihaanCareModal: React.FC<{ onClose: () => void }> = ({ onClose }) => {
+export const ViloCareModal: React.FC<{ onClose: () => void }> = ({ onClose }) => {
   const { membership, upgradeMembership, cancelMembership, showToast } = useApp();
   const [billingCycle, setBillingCycle] = useState<'monthly' | 'annual'>('annual');
   const [selectedTier, setSelectedTier] = useState<'GOLD' | 'PLATINUM'>('GOLD');
@@ -45,7 +45,7 @@ export const VihaanCareModal: React.FC<{ onClose: () => void }> = ({ onClose }) 
           </button>
           <div className="text-center">
             <h2 className="text-sm font-bold text-white flex items-center gap-1.5 justify-center">
-              <span>Vihaan Care</span>
+              <span>Vilo Care</span>
               <Sparkles className="w-4 h-4 text-[#F5D36A]" />
             </h2>
             <p className="text-[10px] text-slate-400">Our Premium Membership</p>

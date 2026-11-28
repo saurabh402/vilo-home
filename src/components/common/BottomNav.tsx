@@ -32,7 +32,7 @@ export const BottomNav: React.FC<BottomNavProps> = ({ currentTab, onTabChange })
 
   return (
     <div className="relative">
-      {/* Floating Vihaan Concierge AI Pill Button */}
+      {/* Floating Vilo Concierge AI Pill Button */}
       <div className="absolute -top-11 left-1/2 -translate-x-1/2 z-30 pointer-events-auto">
         <button
           onClick={() => setIsConciergeOpen(true)}
@@ -43,7 +43,7 @@ export const BottomNav: React.FC<BottomNavProps> = ({ currentTab, onTabChange })
             <span className="absolute -top-0.5 -right-0.5 w-1.5 h-1.5 bg-emerald-400 rounded-full animate-ping"></span>
           </div>
           <span className="text-xs font-bold text-white tracking-wide">
-            {t.vihaanConcierge}
+            {t.viloConcierge}
           </span>
           <Sparkles className="w-3.5 h-3.5 text-[#F5D36A]" />
         </button>

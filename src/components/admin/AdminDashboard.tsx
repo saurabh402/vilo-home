@@ -103,7 +103,7 @@ export const AdminDashboard: React.FC = () => {
           <div className="flex items-center gap-2">
             <ShieldCheck className="w-6 h-6 text-[#F5D36A]" />
             <h2 className="text-lg font-extrabold text-white tracking-tight">
-              Vihaan Command Center & Super Admin
+              Vilo Command Center & Super Admin
             </h2>
           </div>
           <p className="text-slate-300 text-xs mt-0.5">
@@ -161,7 +161,7 @@ export const AdminDashboard: React.FC = () => {
 
             <div className="bg-white p-4 rounded-3xl border border-slate-200 shadow-sm">
               <div className="flex items-center justify-between text-slate-400 mb-1">
-                <span className="text-[10px] font-bold uppercase">Vihaan Commission (15%)</span>
+                <span className="text-[10px] font-bold uppercase">Vilo Commission (15%)</span>
                 <TrendingUp className="w-4 h-4 text-[#D9A928]" />
               </div>
               <span className="text-xl font-extrabold text-[#061A33]">₹22,27,500</span>

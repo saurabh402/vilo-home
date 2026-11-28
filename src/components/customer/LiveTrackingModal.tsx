@@ -275,7 +275,7 @@ export const LiveTrackingModal: React.FC<LiveTrackingModalProps> = ({
               <div>
                 <p className="text-xs text-[#F5D36A] font-semibold">Calling Partner (Masked Line)...</p>
                 <h3 className="text-lg font-bold">{booking.assignedProfessional?.name}</h3>
-                <p className="text-xs text-slate-400 mt-0.5">Vihaan Encrypted Call Gateway</p>
+                <p className="text-xs text-slate-400 mt-0.5">Vilo Encrypted Call Gateway</p>
               </div>
               <button
                 onClick={() => setShowCallModal(false)}

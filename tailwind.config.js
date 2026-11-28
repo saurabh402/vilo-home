@@ -7,7 +7,7 @@ export default {
   theme: {
     extend: {
       colors: {
-        vihaan: {
+        vilo: {
           navy: {
             950: '#040F20',
             900: '#061A33', // Deep Navy Brand

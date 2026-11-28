@@ -22,7 +22,7 @@ export const ReferralModal: React.FC<{ onClose: () => void }> = ({ onClose }) =>
   const handleShare = () => {
     if (navigator.share) {
       navigator.share({
-        title: 'Join Vihaan Home Services',
+        title: 'Join Vilo Home Services',
         text: `Use my invite code ${customerData.referralCode} to get ₹200 OFF on your first booking!`,
         url: window.location.href
       });
@@ -64,7 +64,7 @@ export const ReferralModal: React.FC<{ onClose: () => void }> = ({ onClose }) =>
               Earn ₹200 For Every Friend
             </h3>
             <p className="text-slate-500 text-xs mt-1 leading-relaxed">
-              Give your friends 20% off on their first booking, and you will receive ₹200 in your Vihaan Wallet once they complete their service.
+              Give your friends 20% off on their first booking, and you will receive ₹200 in your Vilo Wallet once they complete their service.
             </p>
           </div>
 

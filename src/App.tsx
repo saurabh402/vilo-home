@@ -16,7 +16,7 @@ import { BookingConfirmationModal } from './components/customer/BookingConfirmat
 import { LiveTrackingModal } from './components/customer/LiveTrackingModal';
 import { ChatModal } from './components/customer/ChatModal';
 import { WalletModal } from './components/customer/WalletModal';
-import { VihaanCareModal } from './components/customer/VihaanCareModal';
+import { ViloCareModal } from './components/customer/ViloCareModal';
 import { EmergencyBookingModal } from './components/customer/EmergencyBookingModal';
 import { DigitalInvoiceModal } from './components/customer/DigitalInvoiceModal';
 import { WarrantyModal } from './components/customer/WarrantyModal';
@@ -311,7 +311,7 @@ export const AppContent: React.FC = () => {
       )}
 
       {activeModal === 'wallet' && <WalletModal onClose={closeModal} />}
-      {activeModal === 'vihaanCare' && <VihaanCareModal onClose={closeModal} />}
+      {activeModal === 'viloCare' && <ViloCareModal onClose={closeModal} />}
       {activeModal === 'emergencyBooking' && <EmergencyBookingModal onClose={closeModal} />}
       {activeModal === 'invoice' && <DigitalInvoiceModal booking={modalPayload} onClose={closeModal} />}
       {activeModal === 'warranty' && <WarrantyModal booking={modalPayload} onClose={closeModal} />}

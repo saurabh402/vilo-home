@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useApp } from '../../context/AppContext';
-import { VihaanLogo } from './VihaanLogo';
+import { ViloLogo } from './ViloLogo';
 import { CITIES_LIST } from '../../data/mockData';
 import {
   MapPin,
@@ -46,7 +46,7 @@ export const Header: React.FC<{
         <div className="flex items-center gap-3">
           {viewMode === 'responsive-desktop' ? (
             <div className="flex items-center gap-3 cursor-pointer" onClick={() => openModal('home')}>
-              <VihaanLogo size="sm" />
+              <ViloLogo size="sm" />
             </div>
           ) : (
             <div className="flex flex-col">
@@ -100,7 +100,7 @@ export const Header: React.FC<{
           {/* Care+ Gold Badge */}
           {customerData.membership.isActive && currentRole === 'CUSTOMER' && (
             <button
-              onClick={() => openModal('vihaanCare')}
+              onClick={() => openModal('viloCare')}
               className="hidden sm:flex items-center gap-1 px-2.5 py-1 bg-gradient-to-r from-[#D9A928]/15 to-[#F5D36A]/20 border border-[#D9A928]/50 text-[#8F6C10] rounded-full text-xs font-bold hover:scale-105 transition shadow-sm"
             >
               <Sparkles className="w-3.5 h-3.5 text-[#D9A928] fill-[#D9A928]" />
@@ -176,7 +176,7 @@ export const Header: React.FC<{
                   <button
                     onClick={() => {
                       setIsUserMenuOpen(false);
-                      openModal('vihaanCare');
+                      openModal('viloCare');
                     }}
                     className="w-full text-left px-4 py-2 hover:bg-[#F7F8FA] flex items-center gap-2.5 text-slate-700 font-medium"
                   >

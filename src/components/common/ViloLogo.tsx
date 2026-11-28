@@ -1,13 +1,13 @@
 import React from 'react';
 
-interface VihaanLogoProps {
+interface ViloLogoProps {
   size?: 'sm' | 'md' | 'lg' | 'xl';
   showTagline?: boolean;
   theme?: 'dark' | 'light' | 'gold';
   className?: string;
 }
 
-export const VihaanLogo: React.FC<VihaanLogoProps> = ({
+export const ViloLogo: React.FC<ViloLogoProps> = ({
   size = 'md',
   showTagline = false,
   theme = 'dark',
@@ -87,7 +87,7 @@ export const VihaanLogo: React.FC<VihaanLogoProps> = ({
             className={`font-serif tracking-tight font-extrabold ${sizeClasses[size].title} ${textColors[theme].title}`}
             style={{ fontFamily: "'Playfair Display', Georgia, serif" }}
           >
-            Vihaan
+            Vilo
           </span>
           <span
             className={`uppercase tracking-[0.22em] font-bold ${sizeClasses[size].sub} ${textColors[theme].sub}`}

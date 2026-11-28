@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { VihaanLogo } from '../common/VihaanLogo';
+import { ViloLogo } from '../common/ViloLogo';
 
 export const SplashScreen: React.FC<{ onFinish: () => void }> = ({ onFinish }) => {
   useEffect(() => {
@@ -42,7 +42,7 @@ export const SplashScreen: React.FC<{ onFinish: () => void }> = ({ onFinish }) =
 
       {/* Center Logo */}
       <div className="flex flex-col items-center z-10 animate-fade-in text-center">
-        <VihaanLogo size="xl" theme="light" />
+        <ViloLogo size="xl" theme="light" />
         <div className="mt-6 space-y-1">
           <p className="text-sm font-medium text-[#F5D36A] tracking-wider uppercase">
             Your Home, Our Care.

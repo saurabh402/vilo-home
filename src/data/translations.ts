@@ -27,7 +27,7 @@ export interface Translations {
   navBookings: string;
   navWallet: string;
   navProfile: string;
-  vihaanConcierge: string;
+  viloConcierge: string;
 
   // Search
   searchPlaceholder: string;
@@ -167,19 +167,19 @@ export const TRANSLATIONS: Record<SupportedLanguage, Translations> = {
     navBookings: 'Bookings',
     navWallet: 'Wallet',
     navProfile: 'Profile',
-    vihaanConcierge: 'Vihaan Concierge',
+    viloConcierge: 'Vilo Concierge',
 
     searchPlaceholder: 'Search home repair, salon, deep cleaning...',
     searchServicesCount: 'Services',
     searchClear: 'Clear',
-    searchVoiceTitle: 'Search with Vihaan AI Voice',
-    searchNoResults: 'No matching service found. Ask Vihaan Concierge AI!',
+    searchVoiceTitle: 'Search with Vilo AI Voice',
+    searchNoResults: 'No matching service found. Ask Vilo Concierge AI!',
 
     bannerFirstBookingTitle: '20% OFF on First Booking',
     bannerFirstBookingSubtitle: 'Experience 5-star verified home services at your doorstep',
     bannerCleaningTitle: 'Flat ₹200 OFF on Home Cleaning',
     bannerCleaningSubtitle: 'Deep scrub, machine floor buffing & kitchen sanitization',
-    bannerCareTitle: 'Vihaan Care+ Gold Pass',
+    bannerCareTitle: 'Vilo Care+ Gold Pass',
     bannerCareSubtitle: 'Save up to ₹4,000 annually with zero convenience fees',
     specialOfferBadge: 'SPECIAL OFFER',
     weekendSpecialBadge: 'WEEKEND SPECIAL',
@@ -200,10 +200,10 @@ export const TRANSLATIONS: Record<SupportedLanguage, Translations> = {
     packagesCombos: 'Packages & Combos',
     saveUpTo: 'SAVE UP TO ₹700',
     saveAmount: 'Save',
-    qualityStandardTitle: 'The Vihaan Quality Standard',
+    qualityStandardTitle: 'The Vilo Quality Standard',
     qualityStandardSubtitle: 'One App • Many Services • Endless Comfort',
 
-    carePlusTitle: 'Vihaan Care+ Membership',
+    carePlusTitle: 'Vilo Care+ Membership',
     carePlusSubtitle: 'Care+ Premium',
     carePlusPerMonth: '₹499 / mo',
     priorityBooking: 'Priority Booking',
@@ -295,19 +295,19 @@ export const TRANSLATIONS: Record<SupportedLanguage, Translations> = {
     navBookings: 'बुकिंग्स',
     navWallet: 'वॉलेट',
     navProfile: 'प्रोफाइल',
-    vihaanConcierge: 'विहान कंसीयज AI',
+    viloConcierge: 'विलो कंसीयज AI',
 
     searchPlaceholder: 'घर की मरम्मत, सैलून, डीप क्लीनिंग खोजें...',
     searchServicesCount: 'सेवाएं',
     searchClear: 'साफ़ करें',
-    searchVoiceTitle: 'विहान वॉयस AI से खोजें',
-    searchNoResults: 'कोई सेवा नहीं मिली। विहान कंसीयज AI से पूछें!',
+    searchVoiceTitle: 'विलो वॉयस AI से खोजें',
+    searchNoResults: 'कोई सेवा नहीं मिली। विलो कंसीयज AI से पूछें!',
 
     bannerFirstBookingTitle: 'पहली बुकिंग पर 20% की छूट',
     bannerFirstBookingSubtitle: 'अपने घर पर 5-स्टार सत्यापित घरेलू सेवाओं का अनुभव लें',
     bannerCleaningTitle: 'होम क्लीनिंग पर फ्लैट ₹200 की छूट',
     bannerCleaningSubtitle: 'डीप स्क्रबिंग, मशीन फ्लोर पॉलिश और किचन सैनिटाइजेशन',
-    bannerCareTitle: 'विहान केयर+ गोल्ड पास',
+    bannerCareTitle: 'विलो केयर+ गोल्ड पास',
     bannerCareSubtitle: 'शून्य सुविधा शुल्क के साथ सालाना ₹4,000 तक बचाएं',
     specialOfferBadge: 'विशेष ऑफर',
     weekendSpecialBadge: 'सप्ताहांत ऑफर',
@@ -328,10 +328,10 @@ export const TRANSLATIONS: Record<SupportedLanguage, Translations> = {
     packagesCombos: 'पैकेज और कॉम्बो',
     saveUpTo: '₹700 तक की बचत',
     saveAmount: 'बचत',
-    qualityStandardTitle: 'विहान गुणवत्ता मानक',
+    qualityStandardTitle: 'विलो गुणवत्ता मानक',
     qualityStandardSubtitle: 'एक ऐप • अनेक सेवाएं • असीम सुविधा',
 
-    carePlusTitle: 'विहान केयर+ सदस्यता',
+    carePlusTitle: 'विलो केयर+ सदस्यता',
     carePlusSubtitle: 'केयर+ प्रीमियम',
     carePlusPerMonth: '₹499 / माह',
     priorityBooking: 'प्राथमिकता बुकिंग',
@@ -423,19 +423,19 @@ export const TRANSLATIONS: Record<SupportedLanguage, Translations> = {
     navBookings: 'Bookings',
     navWallet: 'Wallet',
     navProfile: 'Profile',
-    vihaanConcierge: 'Vihaan Concierge AI',
+    viloConcierge: 'Vilo Concierge AI',
 
     searchPlaceholder: 'Ghar ki repair, salon, deep cleaning search karein...',
     searchServicesCount: 'Services',
     searchClear: 'Clear',
-    searchVoiceTitle: 'Vihaan AI Voice se search karein',
-    searchNoResults: 'Koi service nahi mili. Vihaan Concierge AI se puchein!',
+    searchVoiceTitle: 'Vilo AI Voice se search karein',
+    searchNoResults: 'Koi service nahi mili. Vilo Concierge AI se puchein!',
 
     bannerFirstBookingTitle: 'First Booking par 20% OFF',
     bannerFirstBookingSubtitle: 'Ghar par paayein 5-star verified home services',
     bannerCleaningTitle: 'Home Cleaning par Flat ₹200 OFF',
     bannerCleaningSubtitle: 'Deep scrubbing, machine floor buffing aur kitchen clean',
-    bannerCareTitle: 'Vihaan Care+ Gold Pass',
+    bannerCareTitle: 'Vilo Care+ Gold Pass',
     bannerCareSubtitle: 'Zero convenience fees ke saath saalana ₹4,000 tak bachayein',
     specialOfferBadge: 'SPECIAL OFFER',
     weekendSpecialBadge: 'WEEKEND SPECIAL',
@@ -456,10 +456,10 @@ export const TRANSLATIONS: Record<SupportedLanguage, Translations> = {
     packagesCombos: 'Packages aur Combos',
     saveUpTo: '₹700 TAK BACHAYEIN',
     saveAmount: 'Bachayein',
-    qualityStandardTitle: 'Vihaan Quality Standard',
+    qualityStandardTitle: 'Vilo Quality Standard',
     qualityStandardSubtitle: 'Ek App • Multiple Services • Pura Aaram',
 
-    carePlusTitle: 'Vihaan Care+ Membership',
+    carePlusTitle: 'Vilo Care+ Membership',
     carePlusSubtitle: 'Care+ Premium',
     carePlusPerMonth: '₹499 / month',
     priorityBooking: 'Priority Booking',

@@ -72,7 +72,7 @@ export const ProfessionalProfileModal: React.FC<ProfessionalProfileModalProps> =
                 <ShieldCheck className="w-4 h-4 text-[#0B3A78]" />
               </div>
               <p className="text-slate-500 text-xs">{professional.category}</p>
-              <p className="text-[11px] text-emerald-700 font-bold mt-0.5">✓ Vihaan Verified Master Partner</p>
+              <p className="text-[11px] text-emerald-700 font-bold mt-0.5">✓ Vilo Verified Master Partner</p>
             </div>
 
             {/* Rating Pill */}

@@ -44,7 +44,7 @@ export const DemoCredentialsModal: React.FC<{ onClose: () => void }> = ({ onClos
                 <UserCheck className="w-4 h-4 text-[#F5D36A]" />
                 <span>Customer: Rahul Sharma</span>
               </div>
-              <p className="text-[10px] text-slate-300 mt-0.5">customer@vihaan.demo • OTP: 123456</p>
+              <p className="text-[10px] text-slate-300 mt-0.5">customer@vilo.demo • OTP: 123456</p>
             </div>
             <button
               onClick={() => handleQuickLogin('CUSTOMER')}
@@ -61,7 +61,7 @@ export const DemoCredentialsModal: React.FC<{ onClose: () => void }> = ({ onClos
                 <Briefcase className="w-4 h-4 text-[#F5D36A]" />
                 <span>Partner Pro: Rohit Kumar</span>
               </div>
-              <p className="text-[10px] text-slate-300 mt-0.5">professional@vihaan.demo • Demo@123</p>
+              <p className="text-[10px] text-slate-300 mt-0.5">professional@vilo.demo • Demo@123</p>
             </div>
             <button
               onClick={() => handleQuickLogin('PROFESSIONAL')}
@@ -78,7 +78,7 @@ export const DemoCredentialsModal: React.FC<{ onClose: () => void }> = ({ onClos
                 <ShieldCheck className="w-4 h-4 text-[#F5D36A]" />
                 <span>Super Admin: Sanjay Verma</span>
               </div>
-              <p className="text-[10px] text-slate-300 mt-0.5">admin@vihaan.demo • Demo@123</p>
+              <p className="text-[10px] text-slate-300 mt-0.5">admin@vilo.demo • Demo@123</p>
             </div>
             <button
               onClick={() => handleQuickLogin('ADMIN')}

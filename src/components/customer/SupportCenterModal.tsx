@@ -40,12 +40,12 @@ export const SupportCenterModal: React.FC<{ onClose: () => void }> = ({ onClose 
       a: 'All eligible repair, cleaning, and salon services come with an unconditional 7-day rework guarantee. If anything is amiss, raise a claim for a free inspection.'
     },
     {
-      q: 'How does Vihaan Wallet & Cashback work?',
-      a: 'Cashback from referral codes, booking rewards, and promotions are stored in your Vihaan Wallet. You can use 100% of your wallet balance on your next order.'
+      q: 'How does Vilo Wallet & Cashback work?',
+      a: 'Cashback from referral codes, booking rewards, and promotions are stored in your Vilo Wallet. You can use 100% of your wallet balance on your next order.'
     },
     {
       q: 'Are all service professionals verified?',
-      a: 'Yes! 100% of Vihaan partners undergo background checks, Aadhaar/Govt ID verification, and hands-on skill trade testing.'
+      a: 'Yes! 100% of Vilo partners undergo background checks, Aadhaar/Govt ID verification, and hands-on skill trade testing.'
     }
   ];
 
@@ -141,7 +141,7 @@ export const SupportCenterModal: React.FC<{ onClose: () => void }> = ({ onClose 
               {/* Quick Contact Cards */}
               <div className="grid grid-cols-2 gap-2">
                 <button
-                  onClick={() => showToast('Connecting to 1800-VIHAAN Toll-Free VIP Desk...', 'info')}
+                  onClick={() => showToast('Connecting to 1800-VILO Toll-Free VIP Desk...', 'info')}
                   className="bg-white p-3 rounded-2xl border border-slate-200 flex items-center gap-2.5 hover:border-blue-300 transition text-left"
                 >
                   <div className="w-8 h-8 rounded-xl bg-blue-50 text-[#0B3A78] flex items-center justify-center">
@@ -154,7 +154,7 @@ export const SupportCenterModal: React.FC<{ onClose: () => void }> = ({ onClose 
                 </button>
 
                 <button
-                  onClick={() => showToast('support@vihaanhomes.in opened in mail client', 'info')}
+                  onClick={() => showToast('support@vilohomes.in opened in mail client', 'info')}
                   className="bg-white p-3 rounded-2xl border border-slate-200 flex items-center gap-2.5 hover:border-blue-300 transition text-left"
                 >
                   <div className="w-8 h-8 rounded-xl bg-amber-50 text-[#D9A928] flex items-center justify-center">
@@ -162,7 +162,7 @@ export const SupportCenterModal: React.FC<{ onClose: () => void }> = ({ onClose 
                   </div>
                   <div>
                     <h4 className="font-bold text-[#061A33]">Email Desk</h4>
-                    <p className="text-[10px] text-slate-400">support@vihaan.in</p>
+                    <p className="text-[10px] text-slate-400">support@vilo.in</p>
                   </div>
                 </button>
               </div>

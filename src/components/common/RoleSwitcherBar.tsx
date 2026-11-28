@@ -43,7 +43,7 @@ export const RoleSwitcherBar: React.FC = () => {
       <div className="flex items-center gap-2">
         <div className="flex items-center gap-1.5 bg-[#0B3A78] text-[#F5D36A] px-2 py-0.5 rounded font-semibold border border-[#D9A928]/40">
           <Sparkles className="w-3.5 h-3.5 animate-pulse" />
-          <span>VIHAAN v1.0</span>
+          <span>VILO v1.0</span>
         </div>
         <span className="hidden sm:inline text-slate-300 font-medium">
           {t.brandTagline}

@@ -1,8 +1,8 @@
-# 👑 Vihaan Home Services - Enterprise Production Application
+# 👑 Vilo Home Services - Enterprise Production Application
 
 <div align="center">
 
-<img src="./public/docs/images/vihaan-logo-crest.jpg" alt="Vihaan Home Services - Official Royal Emblem" width="340" style="border-radius: 16px; margin-bottom: 8px;" />
+<img src="./public/docs/images/vilo-logo-crest.jpg" alt="Vilo Home Services - Official Royal Emblem" width="340" style="border-radius: 16px; margin-bottom: 8px;" />
 
 ### *"Your Home, Our Care. Professional Services at Your Doorstep."*
 
@@ -11,7 +11,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7.3-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.4.17-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
 
-*Built strictly according to the **Vihaan Home Services Product Requirements & Build Specification (34 Pages)** and official reference UI mockup.*
+*Built strictly according to the **Vilo Home Services Product Requirements & Build Specification (34 Pages)** and official reference UI mockup.*
 
 </div>
 
@@ -20,7 +20,7 @@
 ## 📸 Official UI Showcase & Design System
 
 <div align="center">
-  <img src="./public/docs/images/vihaan-ui-screens-overview.jpg" alt="Vihaan Home Services - Full Mobile & Web App Screen Suite" width="100%" style="border-radius: 20px; box-shadow: 0 12px 36px rgba(6, 26, 51, 0.25); border: 1px solid rgba(217, 169, 40, 0.35); margin: 16px 0;" />
+  <img src="./public/docs/images/vilo-ui-screens-overview.jpg" alt="Vilo Home Services - Full Mobile & Web App Screen Suite" width="100%" style="border-radius: 20px; box-shadow: 0 12px 36px rgba(6, 26, 51, 0.25); border: 1px solid rgba(217, 169, 40, 0.35); margin: 16px 0;" />
   <p><em>Complete Production UI Suite: Splash, Onboarding, OTP Verification, Catalog, 8-Step Wizard, Real-time GPS Tracking, Care+ Pass, and Wallet Hub.</em></p>
 </div>
 
@@ -28,14 +28,14 @@
 
 ## 🌟 Overview & Architecture
 
-Vihaan Home Services is an enterprise-grade, luxury home service marketplace and operations suite. It delivers high-touch customer experiences, real-time dispatch operations for service professionals, and a complete command center for platform administrators.
+Vilo Home Services is an enterprise-grade, luxury home service marketplace and operations suite. It delivers high-touch customer experiences, real-time dispatch operations for service professionals, and a complete command center for platform administrators.
 
 <table align="center" width="100%">
   <tr>
     <td width="30%" align="center" valign="middle">
-      <img src="./public/docs/images/vihaan-app-icon.jpg" alt="Vihaan App Icon" width="220" style="border-radius: 24px; box-shadow: 0 8px 24px rgba(6, 26, 51, 0.2);" />
+      <img src="./public/docs/images/vilo-app-icon.jpg" alt="Vilo App Icon" width="220" style="border-radius: 24px; box-shadow: 0 8px 24px rgba(6, 26, 51, 0.2);" />
       <br/>
-      <strong>Vihaan Official App Emblem</strong>
+      <strong>Vilo Official App Emblem</strong>
     </td>
     <td width="70%" valign="top">
       <h3>🎨 Brand Identity & Design System</h3>
@@ -69,9 +69,9 @@ The platform features an instant **Role Switcher Bar** with pre-configured mock 
 
 | Role | Account Name | Demo Email | Password | OTP (Universal / Service) | Key Capabilities |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Customer** | Rahul Sharma | `customer@vihaan.demo` | `Demo@123` | `123456` | Splash & Onboarding, 8+ Category Browsing, 8-Step Wizard, GPS Live Tracking, Masked Chat, Vihaan Care+ Pass, Loyalty Wallet, Warranty Claims, Digital PDF Invoices. |
-| **Service Pro** | Rohit Kumar | `professional@vihaan.demo` | `Demo@123` | `123456` (Start OTP: `4821` / `1234`) | Real-time Job Dispatch, Online/Offline Toggle, Doorstep Arrival Alert, 4-digit Customer Start OTP verification, Work Proof Photo Upload, Daily ₹2,450 Earnings & Instant Payouts. |
-| **Super Admin** | Sanjay Verma | `admin@vihaan.demo` | `Demo@123` | `123456` | ₹1.48 Cr GMV Platform Analytics, Dynamic Catalog CRUD, Partner KYC Document Approvals, Global Booking Status Overrides, Coupon Code Engine, Helpdesk Ticket Resolution. |
+| **Customer** | Rahul Sharma | `customer@vilo.demo` | `Demo@123` | `123456` | Splash & Onboarding, 8+ Category Browsing, 8-Step Wizard, GPS Live Tracking, Masked Chat, Vilo Care+ Pass, Loyalty Wallet, Warranty Claims, Digital PDF Invoices. |
+| **Service Pro** | Rohit Kumar | `professional@vilo.demo` | `Demo@123` | `123456` (Start OTP: `4821` / `1234`) | Real-time Job Dispatch, Online/Offline Toggle, Doorstep Arrival Alert, 4-digit Customer Start OTP verification, Work Proof Photo Upload, Daily ₹2,450 Earnings & Instant Payouts. |
+| **Super Admin** | Sanjay Verma | `admin@vilo.demo` | `Demo@123` | `123456` | ₹1.48 Cr GMV Platform Analytics, Dynamic Catalog CRUD, Partner KYC Document Approvals, Global Booking Status Overrides, Coupon Code Engine, Helpdesk Ticket Resolution. |
 
 > 💡 **Quick Access:** Click the top toolbar's role chips or the **"Demo OTP: 123456"** button to jump into any role instantly without re-typing.
 
@@ -92,8 +92,8 @@ The platform features an instant **Role Switcher Bar** with pre-configured mock 
 2. **Date Selection:** Interactive horizontal calendar date chips.
 3. **Time Slot Selector:** Standard slots (09:00 AM, 11:00 AM, 01:00 PM, 04:00 PM, 07:00 PM).
 4. **Doorstep Address Picker:** Switch between saved Home/Work addresses or add custom addresses with landmark details.
-5. **Professional Matching:** Choose between Vihaan Smart Auto-Match or browse verified individual professionals by rating and portfolio.
-6. **Flexible Payment Gateways:** UPI, Credit / Debit Cards, Net Banking, Vihaan Wallet, and Cash on Delivery.
+5. **Professional Matching:** Choose between Vilo Smart Auto-Match or browse verified individual professionals by rating and portfolio.
+6. **Flexible Payment Gateways:** UPI, Credit / Debit Cards, Net Banking, Vilo Wallet, and Cash on Delivery.
 7. **Coupons & Rewards Redemption:** Instant coupon codes (`FIRST20`, `HOME150`, `CLEAN100`) and direct redemption of reward points (2 points = ₹1).
 8. **Confirmation Celebration:** Confetti burst, unique booking code (e.g., `#VH24561`), calendar sync prompt, and direct link to live GPS tracking.
 
@@ -103,12 +103,12 @@ The platform features an instant **Role Switcher Bar** with pre-configured mock 
 - **Encrypted In-App Chat:** Real-time bi-directional messaging between customer and partner with quick reply chips, doorstep photo sharing, and live location pins.
 - **Doorstep Security:** Secure 4-digit start OTP shared only when the partner arrives at the doorstep.
 
-### 4. Vihaan Concierge AI Assistant
+### 4. Vilo Concierge AI Assistant
 - Floating voice- and text-enabled AI concierge assistant.
 - Multilingual natural language understanding supporting **English**, **Hindi (हिन्दी)**, and **Hinglish**.
 - Voice-enabled speech input and synthesized voice readout for queries on bookings, cooling issues, pricing, coupons, and wallet balances.
 
-### 5. Vihaan Care+ Gold VIP Membership
+### 5. Vilo Care+ Gold VIP Membership
 - Luxury Gold VIP membership pass card with embossed crown crest monogram.
 - Perks: Priority booking slots (45–60 mins), up to 30% extra member discounts, free quarterly inspections, and zero convenience charges.
 - Flexible annual and monthly subscription switching.
@@ -116,7 +116,7 @@ The platform features an instant **Role Switcher Bar** with pre-configured mock 
 ### 6. Digital Invoices & 7-Day Guarantee
 - **Printable Tax Invoices:** Detailed GST digital invoices with one-click print and PDF download trigger.
 - **7-Day Workmanship Warranty:** Free re-inspection claim filing and instant resolution tracking directly from the booking record.
-- **Instant Wallet Refunds & Free Rescheduling:** 100% instant refund back to Vihaan Wallet for cancellations up to 2 hours prior to the slot.
+- **Instant Wallet Refunds & Free Rescheduling:** 100% instant refund back to Vilo Wallet for cancellations up to 2 hours prior to the slot.
 
 ### 7. Professional & Super Admin Command Hubs
 - **Partner Hub:** Manage incoming requests, view turn-by-turn navigation, trigger doorstep arrival alerts, verify start OTPs, upload completion proof photos, and request instant daily bank payouts.
@@ -139,7 +139,7 @@ The platform features an instant **Role Switcher Bar** with pre-configured mock 
 ## 📁 Project Directory Structure
 
 ```text
-vihaan-home/
+vilo-home/
 ├── index.html                   # HTML5 Entry Point with Google Fonts & Meta tags
 ├── package.json                 # Dependencies & Build Scripts
 ├── postcss.config.js            # PostCSS configuration
@@ -149,9 +149,9 @@ vihaan-home/
 ├── public/
 │   └── docs/
 │       └── images/              # Official Brand & UI Assets
-│           ├── vihaan-logo-crest.jpg
-│           ├── vihaan-ui-screens-overview.jpg
-│           └── vihaan-app-icon.jpg
+│           ├── vilo-logo-crest.jpg
+│           ├── vilo-ui-screens-overview.jpg
+│           └── vilo-app-icon.jpg
 ├── src/
 │   ├── main.tsx                 # Application bootstrap
 │   ├── App.tsx                  # Master viewport container & modal dispatcher
@@ -167,7 +167,7 @@ vihaan-home/
 │       │   ├── Header.tsx               # Sticky header with location & wallet pill
 │       │   ├── BottomNav.tsx            # iOS bottom navigation bar
 │       │   ├── RoleSwitcherBar.tsx      # Top developer/demo role switch toolbar
-│       │   ├── VihaanLogo.tsx           # Scalable SVG Crown monogram & wordmark
+│       │   ├── ViloLogo.tsx           # Scalable SVG Crown monogram & wordmark
 │       │   ├── DemoCredentialsModal.tsx # Quick-copy demo credentials dialog
 │       │   └── ToastContainer.tsx       # Floating alert toasts
 │       ├── customer/            # Customer Portal Views & Modals
@@ -180,7 +180,7 @@ vihaan-home/
 │       │   ├── ChatModal.tsx            # Masked customer-partner chat
 │       │   ├── BookingHistoryScreen.tsx # History tabs (Ongoing, Completed, Cancelled)
 │       │   ├── ConciergeAIFloating.tsx  # Floating voice & multilingual AI assistant
-│       │   ├── VihaanCareModal.tsx      # Care+ Gold membership modal
+│       │   ├── ViloCareModal.tsx      # Care+ Gold membership modal
 │       │   ├── WalletModal.tsx          # Dual balance wallet & transactions
 │       │   ├── EmergencyBookingModal.tsx# 90-min SOS instant booking
 │       │   ├── DigitalInvoiceModal.tsx  # Printable tax invoice
@@ -212,7 +212,7 @@ vihaan-home/
 
 ```bash
 # 1. Clone repository or navigate to project directory
-cd vihaan-home
+cd vilo-home
 
 # 2. Install dependencies
 npm install
@@ -250,4 +250,4 @@ npm run preview
 ---
 
 ## 📄 License
-This project is proprietary and built for Vihaan Home Services. All rights reserved.
+This project is proprietary and built for Vilo Home Services. All rights reserved.

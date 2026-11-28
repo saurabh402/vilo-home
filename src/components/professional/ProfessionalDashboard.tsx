@@ -399,7 +399,7 @@ export const ProfessionalDashboard: React.FC = () => {
                   <span className="font-bold text-emerald-600">+₹675</span>
                 </div>
                 <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 text-slate-700">
-                  <span>Vihaan Platform Commission (15%)</span>
+                  <span>Vilo Platform Commission (15%)</span>
                   <span className="font-bold text-slate-400">-₹163</span>
                 </div>
               </div>

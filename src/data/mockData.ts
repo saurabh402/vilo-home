@@ -32,7 +32,7 @@ export const DEMO_USERS: {
   customer: {
     id: 'usr_cust_01',
     name: 'Rahul Sharma',
-    email: 'customer@vihaan.demo',
+    email: 'customer@vilo.demo',
     phone: '+91 98765 43210',
     role: 'CUSTOMER',
     city: 'Bhopal, MP',
@@ -46,7 +46,7 @@ export const DEMO_USERS: {
     referralEarnings: 600,
     membership: {
       tier: 'GOLD',
-      tierName: 'Vihaan Care+ Gold',
+      tierName: 'Vilo Care+ Gold',
       isActive: true,
       expiresAt: '2025-05-24T00:00:00Z',
       monthlyPrice: 499,
@@ -100,7 +100,7 @@ export const DEMO_USERS: {
   professional: {
     id: 'pro_rohit_01',
     name: 'Rohit Kumar',
-    email: 'professional@vihaan.demo',
+    email: 'professional@vilo.demo',
     phone: '+91 98123 45678',
     role: 'PROFESSIONAL',
     city: 'Bhopal, MP',
@@ -152,7 +152,7 @@ export const DEMO_USERS: {
   admin: {
     id: 'usr_admin_01',
     name: 'Sanjay Verma',
-    email: 'admin@vihaan.demo',
+    email: 'admin@vilo.demo',
     phone: '+91 99999 88888',
     role: 'ADMIN',
     city: 'Bhopal, MP',
@@ -167,7 +167,7 @@ export const PROS_LIST: Professional[] = [
   {
     id: 'pro_neha_02',
     name: 'Neha Sharma',
-    email: 'neha.sharma@vihaan.demo',
+    email: 'neha.sharma@vilo.demo',
     phone: '+91 98234 56789',
     role: 'PROFESSIONAL',
     city: 'Bhopal, MP',
@@ -198,7 +198,7 @@ export const PROS_LIST: Professional[] = [
   {
     id: 'pro_arjun_03',
     name: 'Arjun Singh',
-    email: 'arjun.singh@vihaan.demo',
+    email: 'arjun.singh@vilo.demo',
     phone: '+91 98345 67890',
     role: 'PROFESSIONAL',
     city: 'Bhopal, MP',
@@ -228,7 +228,7 @@ export const PROS_LIST: Professional[] = [
   {
     id: 'pro_pooja_04',
     name: 'Pooja Verma',
-    email: 'pooja.verma@vihaan.demo',
+    email: 'pooja.verma@vilo.demo',
     phone: '+91 98456 78901',
     role: 'PROFESSIONAL',
     city: 'Bhopal, MP',
@@ -258,7 +258,7 @@ export const PROS_LIST: Professional[] = [
   {
     id: 'pro_vikram_05',
     name: 'Vikram Rathore',
-    email: 'vikram.rathore@vihaan.demo',
+    email: 'vikram.rathore@vilo.demo',
     phone: '+91 98567 89012',
     role: 'PROFESSIONAL',
     city: 'Bhopal, MP',
@@ -813,7 +813,7 @@ export const OFFER_BANNERS: OfferBanner[] = [
   },
   {
     id: 'ban_03',
-    title: 'Vihaan Care+ Gold Pass',
+    title: 'Vilo Care+ Gold Pass',
     subtitle: 'Save up to ₹4,000 annually with zero convenience fees',
     badge: 'MEMBERSHIP',
     ctaText: 'JOIN NOW →',
@@ -960,7 +960,7 @@ export const INITIAL_NOTIFICATIONS: NotificationItem[] = [
     id: 'notif_02',
     userId: 'usr_cust_01',
     title: '₹120 Booking Cashback Added 💰',
-    message: 'Cashback for your completed booking has been credited to your Vihaan Wallet.',
+    message: 'Cashback for your completed booking has been credited to your Vilo Wallet.',
     type: 'WALLET',
     isRead: false,
     createdAt: 'Yesterday'
@@ -982,7 +982,7 @@ export const INITIAL_TICKETS: SupportTicket[] = [
     ticketNumber: 'TKT-8942',
     customerId: 'usr_cust_01',
     customerName: 'Rahul Sharma',
-    customerEmail: 'customer@vihaan.demo',
+    customerEmail: 'customer@vilo.demo',
     customerPhone: '+91 98765 43210',
     bookingId: 'VH24561',
     category: 'Booking Issues',
@@ -999,7 +999,7 @@ export const INITIAL_TICKETS: SupportTicket[] = [
       },
       {
         senderRole: 'SUPPORT',
-        senderName: 'Vihaan Support Team',
+        senderName: 'Vilo Support Team',
         message: 'Hello Rahul! Yes, beard trim is already included in your Premium Haircut package at no extra charge. Rohit has been notified!',
         timestamp: '10:38 AM'
       }

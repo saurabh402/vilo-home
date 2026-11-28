@@ -361,7 +361,7 @@ export const BookingFlowModal: React.FC<BookingFlowModalProps> = ({
             )}
           </div>
 
-          {/* 4. Select Professional (Vihaan Auto Best Match vs Pick Manually) */}
+          {/* 4. Select Professional (Vilo Auto Best Match vs Pick Manually) */}
           <div>
             <label className="block font-bold text-[#061A33] mb-2 flex items-center gap-1.5">
               <ShieldCheck className="w-3.5 h-3.5 text-[#0B3A78]" />
@@ -380,7 +380,7 @@ export const BookingFlowModal: React.FC<BookingFlowModalProps> = ({
               >
                 <div className="flex items-center gap-1 text-[11px] text-[#D9A928] font-bold mb-0.5">
                   <Sparkles className="w-3.5 h-3.5" />
-                  <span>Vihaan Smart Match</span>
+                  <span>Vilo Smart Match</span>
                 </div>
                 <p className="text-[10px] text-slate-500">Auto-assign top rated nearby pro (Recommended)</p>
               </button>

@@ -131,7 +131,7 @@ export const ConciergeAIFloating: React.FC = () => {
   return (
     <div className="fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4 select-none animate-fade-in">
       <div className="bg-[#061A33] border border-[#D9A928]/50 text-white w-full max-w-lg rounded-t-3xl sm:rounded-3xl shadow-2xl overflow-hidden flex flex-col justify-between max-h-[90vh] h-[640px] animate-slide-up">
-        {/* Header (Matching Reference Mockup Vihaan Concierge Banner) */}
+        {/* Header (Matching Reference Mockup Vilo Concierge Banner) */}
         <div className="px-4 py-3.5 bg-gradient-to-r from-[#040F20] via-[#061A33] to-[#0B3A78] border-b border-slate-800 flex items-center justify-between">
           <div className="flex items-center gap-2.5">
             <div className="relative">
@@ -143,7 +143,7 @@ export const ConciergeAIFloating: React.FC = () => {
             <div>
               <div className="flex items-center gap-1.5">
                 <h3 className="text-sm font-extrabold text-[#F5D36A] tracking-wide">
-                  Vihaan Concierge
+                  Vilo Concierge
                 </h3>
                 <span className="text-[9px] bg-amber-500/20 text-[#F5D36A] px-1.5 py-0.5 rounded font-bold border border-amber-500/30">
                   AI ASSISTANT
@@ -246,7 +246,7 @@ export const ConciergeAIFloating: React.FC = () => {
           {isThinking && (
             <div className="flex items-center gap-2 text-xs text-[#F5D36A] bg-[#0A1A2E] p-3 rounded-2xl w-max border border-slate-700">
               <Sparkles className="w-4 h-4 animate-spin" />
-              <span>Vihaan AI is thinking...</span>
+              <span>Vilo AI is thinking...</span>
             </div>
           )}
 
@@ -291,7 +291,7 @@ export const ConciergeAIFloating: React.FC = () => {
             type="text"
             value={inputVal}
             onChange={(e) => setInputVal(e.target.value)}
-            placeholder={isListening ? 'Listening to your voice...' : 'Ask Vihaan Concierge...'}
+            placeholder={isListening ? 'Listening to your voice...' : 'Ask Vilo Concierge...'}
             className="flex-1 bg-[#0A1A2E] px-3 py-2.5 rounded-xl text-xs text-white placeholder-slate-400 border border-slate-700 focus:outline-none focus:border-[#D9A928]"
           />
 

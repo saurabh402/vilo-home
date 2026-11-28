@@ -1,6 +1,6 @@
 import React from 'react';
 import { Booking } from '../../types';
-import { VihaanLogo } from '../common/VihaanLogo';
+import { ViloLogo } from '../common/ViloLogo';
 import {
   ArrowLeft,
   Download,
@@ -51,7 +51,7 @@ export const DigitalInvoiceModal: React.FC<DigitalInvoiceModalProps> = ({ bookin
         <div className="p-5 sm:p-6 overflow-y-auto flex-1 space-y-4 text-xs font-sans">
           {/* Brand & Invoice Heading */}
           <div className="flex items-start justify-between border-b border-slate-200 pb-4">
-            <VihaanLogo size="sm" theme="dark" />
+            <ViloLogo size="sm" theme="dark" />
             <div className="text-right">
               <span className="text-[10px] font-bold text-[#0B3A78] uppercase tracking-wider block">
                 TAX INVOICE

@@ -160,7 +160,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const [selectedCity, setSelectedCity] = useState<string>('Bhopal, MP');
   const [language, setLanguageState] = useState<SupportedLanguage>(() => {
     try {
-      const saved = localStorage.getItem('vihaan_lang') as SupportedLanguage;
+      const saved = localStorage.getItem('vilo_lang') as SupportedLanguage;
       if (saved && (saved === 'en' || saved === 'hi' || saved === 'hinglish')) {
         return saved;
       }
@@ -174,7 +174,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     const prevLang = language;
     setLanguageState(lang);
     try {
-      localStorage.setItem('vihaan_lang', lang);
+      localStorage.setItem('vilo_lang', lang);
     } catch (e) {
       // ignore
     }
@@ -278,7 +278,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     {
       id: 'cnc_01',
       sender: 'concierge',
-      text: 'Namaste Rahul! 🙏 I am your **Vihaan Concierge AI**.\n\nI can help you instantly book verified salon artists, deep cleaning squads, emergency plumbers, check your order live status, or apply the best gold coupons. How can I care for your home today?',
+      text: 'Namaste Rahul! 🙏 I am your **Vilo Concierge AI**.\n\nI can help you instantly book verified salon artists, deep cleaning squads, emergency plumbers, check your order live status, or apply the best gold coupons. How can I care for your home today?',
       serviceSuggestions: [SERVICES[0], SERVICES[1], SERVICES[3]],
       timestamp: 'Just now'
     }
@@ -625,7 +625,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       },
       ...prev
     ]);
-    showToast(`₹${amount} added to your Vihaan Wallet!`, 'success');
+    showToast(`₹${amount} added to your Vilo Wallet!`, 'success');
   };
 
   const redeemPointsForDiscount = (points: number) => {
@@ -640,7 +640,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const upgradeMembership = (tier: 'GOLD' | 'PLATINUM') => {
     setMembership({
       tier,
-      tierName: tier === 'GOLD' ? 'Vihaan Care+ Gold' : 'Vihaan Care+ Platinum',
+      tierName: tier === 'GOLD' ? 'Vilo Care+ Gold' : 'Vilo Care+ Platinum',
       isActive: true,
       expiresAt: '2026-10-08T00:00:00Z',
       monthlyPrice: tier === 'GOLD' ? 499 : 899,
@@ -762,7 +762,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
             ...t.messages,
             {
               senderRole,
-              senderName: senderRole === 'CUSTOMER' ? customerData.name : 'Vihaan Executive',
+              senderName: senderRole === 'CUSTOMER' ? customerData.name : 'Vilo Executive',
               message,
               timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
             }
@@ -869,7 +869,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         replyText = 'You have no active bookings at the moment. Would you like to explore our top salon or home cleaning packages?';
       }
     } else if (lower.includes('wallet') || lower.includes('balance') || lower.includes('points') || lower.includes('paisa')) {
-      replyText = `Your current **Vihaan Wallet balance is ₹${walletBalance}** and you have **${rewardPoints} Reward Points** (worth ₹${Math.floor(rewardPoints / 2)} instant discount at checkout)!`;
+      replyText = `Your current **Vilo Wallet balance is ₹${walletBalance}** and you have **${rewardPoints} Reward Points** (worth ₹${Math.floor(rewardPoints / 2)} instant discount at checkout)!`;
     } else if (lower.includes('coupon') || lower.includes('offer') || lower.includes('discount')) {
       replyText =
         'Here are today’s active gold coupons:\n• **FIRST20**: 20% OFF on first booking (Max ₹200)\n• **HOME150**: Flat ₹150 OFF on Home Cleaning\n• **CLEAN100**: Flat ₹100 OFF on orders above ₹400\n\nYou can apply them directly on the checkout screen!';

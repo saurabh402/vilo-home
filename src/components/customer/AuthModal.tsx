@@ -29,7 +29,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ onClose, initialMode = 'lo
   const [canResend, setCanResend] = useState(false);
 
   // Email login state
-  const [email, setEmail] = useState('customer@vihaan.demo');
+  const [email, setEmail] = useState('customer@vilo.demo');
   const [password, setPassword] = useState('Demo@123');
 
   // Resend Timer Effect
@@ -114,7 +114,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ onClose, initialMode = 'lo
 
           <div className="flex items-center gap-1 text-[11px] font-bold text-[#D9A928] bg-amber-50 px-2.5 py-1 rounded-full border border-amber-200">
             <ShieldCheck className="w-3.5 h-3.5 text-[#D9A928]" />
-            <span>Vihaan Secure Auth</span>
+            <span>Vilo Secure Auth</span>
           </div>
 
           <div className="w-8"></div>
@@ -128,7 +128,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ onClose, initialMode = 'lo
                 Welcome Back 👋
               </h2>
               <p className="text-xs text-slate-500 mt-1">
-                Let's get you logged in to Vihaan Home Services
+                Let's get you logged in to Vilo Home Services
               </p>
             </div>
 

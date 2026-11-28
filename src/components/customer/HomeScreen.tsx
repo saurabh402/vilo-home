@@ -231,7 +231,7 @@ export const HomeScreen: React.FC<{
                 if (currentBanner.couponCode) {
                   openModal('booking', { service: services[0], coupon: currentBanner.couponCode });
                 } else {
-                  openModal('vihaanCare');
+                  openModal('viloCare');
                 }
               }}
               className="mt-2.5 inline-flex items-center gap-1.5 px-3.5 py-1.5 bg-[#D9A928] hover:bg-[#e0b232] text-[#061A33] rounded-xl text-xs font-extrabold shadow-sm hover:scale-105 active:scale-95 transition"
@@ -348,9 +348,9 @@ export const HomeScreen: React.FC<{
         </div>
       </div>
 
-      {/* 6. Vihaan Care+ Membership Pass Card */}
+      {/* 6. Vilo Care+ Membership Pass Card */}
       <div
-        onClick={() => openModal('vihaanCare')}
+        onClick={() => openModal('viloCare')}
         className="rounded-3xl bg-gradient-to-br from-[#061A33] via-[#0B254A] to-[#040F20] p-4 text-white shadow-card border border-[#D9A928]/40 relative overflow-hidden cursor-pointer hover:border-[#D9A928] transition group"
       >
         <div className="absolute -right-8 -bottom-8 w-40 h-40 bg-[#D9A928]/10 rounded-full blur-2xl"></div>

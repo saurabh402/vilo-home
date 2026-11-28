@@ -65,7 +65,7 @@ export const CancelModal: React.FC<CancelModalProps> = ({ booking, onClose }) =>
             <div>
               <h4 className="font-bold text-emerald-900 text-xs">100% Instant Wallet Refund</h4>
               <p className="text-[10px] text-emerald-700 mt-0.5">
-                ₹{booking.priceBreakdown.totalAmount} will be immediately returned to your Vihaan Wallet.
+                ₹{booking.priceBreakdown.totalAmount} will be immediately returned to your Vilo Wallet.
               </p>
             </div>
           </div>

@@ -1,5 +1,5 @@
 import React from 'react';
-import { VihaanLogo } from '../common/VihaanLogo';
+import { ViloLogo } from '../common/ViloLogo';
 import { Sparkles, ShieldCheck, Clock, Award } from 'lucide-react';
 
 export const OnboardingScreen: React.FC<{
@@ -10,10 +10,10 @@ export const OnboardingScreen: React.FC<{
     <div className="min-h-[700px] h-full w-full bg-white flex flex-col justify-between p-6 select-none animate-fade-in">
       {/* Top Brand Logo */}
       <div className="flex flex-col items-center pt-4">
-        <VihaanLogo size="lg" theme="dark" />
+        <ViloLogo size="lg" theme="dark" />
         <div className="mt-4 text-center">
           <h2 className="text-xl font-bold text-[#061A33] tracking-tight">
-            Welcome to Vihaan
+            Welcome to Vilo
           </h2>
           <p className="text-xs text-[#D9A928] font-bold uppercase tracking-wider mt-0.5">
             Home Services

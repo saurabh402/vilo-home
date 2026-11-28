@@ -95,7 +95,7 @@ export const NotificationsModal: React.FC<{ onClose: () => void }> = ({ onClose 
         {/* Footer */}
         <div className="p-3 bg-white border-t border-slate-100 text-center">
           <p className="text-[10px] text-slate-400">
-            Real-time status alerts powered by Vihaan Event Engine
+            Real-time status alerts powered by Vilo Event Engine
           </p>
         </div>
       </div>

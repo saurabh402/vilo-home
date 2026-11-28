@@ -57,7 +57,7 @@ export const WarrantyModal: React.FC<WarrantyModalProps> = ({ booking, onClose }
               <ShieldCheck className="w-4 h-4 text-[#F5D36A]" />
               <span>7-Day Service Warranty</span>
             </h2>
-            <p className="text-[10px] text-slate-300">Vihaan Hassle-Free Coverage</p>
+            <p className="text-[10px] text-slate-300">Vilo Hassle-Free Coverage</p>
           </div>
           <div className="w-7"></div>
         </div>
@@ -141,7 +141,7 @@ export const WarrantyModal: React.FC<WarrantyModalProps> = ({ booking, onClose }
         {/* Footer */}
         <div className="p-3 bg-white border-t border-slate-100 text-center">
           <p className="text-[10px] text-slate-400">
-            No questions asked 100% free rework guarantee by Vihaan
+            No questions asked 100% free rework guarantee by Vilo
           </p>
         </div>
       </div>

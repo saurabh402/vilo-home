@@ -164,7 +164,7 @@ export const ProfileScreen: React.FC<{
         </button>
 
         <button
-          onClick={() => openModal('vihaanCare')}
+          onClick={() => openModal('viloCare')}
           className="w-full p-3.5 flex items-center justify-between hover:bg-[#F7F8FA] transition text-left"
         >
           <div className="flex items-center gap-3">
@@ -172,7 +172,7 @@ export const ProfileScreen: React.FC<{
               <Sparkles className="w-4 h-4" />
             </div>
             <div>
-              <h4 className="font-bold text-[#061A33]">Vihaan Care+ Membership</h4>
+              <h4 className="font-bold text-[#061A33]">Vilo Care+ Membership</h4>
               <p className="text-[10px] text-slate-400">VIP discounts & zero convenience fee</p>
             </div>
           </div>

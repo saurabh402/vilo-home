@@ -1,4 +1,4 @@
-// Vihaan Home Services - Comprehensive Type Definitions
+// Vilo Home Services - Comprehensive Type Definitions
 
 export type UserRole = 'CUSTOMER' | 'PROFESSIONAL' | 'ADMIN' | 'SUPER_ADMIN';
 

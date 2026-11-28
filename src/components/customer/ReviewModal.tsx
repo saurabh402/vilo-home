@@ -176,7 +176,7 @@ export const ReviewModal: React.FC<ReviewModalProps> = ({ booking, onClose }) =>
           {/* Reward Bonus Pill */}
           <div className="bg-amber-50 border border-amber-200 p-2.5 rounded-xl flex items-center gap-2 text-amber-800">
             <Gift className="w-4 h-4 text-[#D9A928] flex-shrink-0" />
-            <span>You will receive <strong>50 Vihaan Reward Points</strong> upon submitting!</span>
+            <span>You will receive <strong>50 Vilo Reward Points</strong> upon submitting!</span>
           </div>
 
           <button

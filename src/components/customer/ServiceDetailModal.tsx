@@ -191,7 +191,7 @@ export const ServiceDetailModal: React.FC<ServiceDetailModalProps> = ({
             <div className="bg-[#061A33] text-white rounded-2xl p-4 border border-[#D9A928]/40">
               <div className="flex items-center gap-2 mb-2">
                 <Award className="w-5 h-5 text-[#F5D36A]" />
-                <h4 className="text-xs font-bold text-[#F5D36A]">The Vihaan Promise</h4>
+                <h4 className="text-xs font-bold text-[#F5D36A]">The Vilo Promise</h4>
               </div>
               <ul className="text-xs text-slate-200 space-y-1.5">
                 <li className="flex items-center gap-1.5">
